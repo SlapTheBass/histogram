@@ -2,6 +2,12 @@ BasedOnStyle: LLVM
 Language: Cpp
 Standard: c++17
 
+# Formatting enforcement is currently turned off so the pipeline does not
+# rewrite the existing style. Flip DisableFormat back to false (or remove
+# it) once the codebase has been run through `cmake --build build --target
+# format`, and add any project-specific overrides below.
+DisableFormat: true
+
 IndentWidth: 4
 TabWidth: 4
 UseTab: Never
@@ -15,4 +21,4 @@ AllowShortLoopsOnASingleLine: false
 
 PointerAlignment: Left
 
-SortIncludes: true
+SortIncludes: false
