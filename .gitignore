@@ -1,0 +1,51 @@
+# Build output
+build/
+out/
+cmake-build-*/
+
+# CMake artifacts (in case anyone configures in-source)
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+compile_commands.json
+_deps/
+
+# Compiled binaries / intermediates
+*.obj
+*.o
+*.lib
+*.a
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.exp
+*.ilk
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# VS Code
+.vscode/
+
+# JetBrains (CLion, ReSharper)
+.idea/
+cmake-build-*/
+
+# clangd / ccls caches
+.cache/
+.clangd/
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
